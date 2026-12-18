@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "External editor",
+    "description": "Compose long composer drafts in a real editor, terminal or GUI. Adds a pencil button to the composer tool row that opens the current draft in the configured default editor — Vim, Neovim, Emacs (terminal or GUI), or another editor — and returns the text when you save and quit. The default editor and the terminal are chosen on the External editor page in Plugins. The Host must be able to open a terminal window or a GUI app. Editors and the terminal command are configurable, and reference chips such as @file return as plain text. Drafts are capped at 2 MiB, and an editor left open past the configured timeout is closed."
+  }
+}

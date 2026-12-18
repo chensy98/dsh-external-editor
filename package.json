@@ -1,0 +1,55 @@
+{
+  "name": "dsh-external-editor",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Compose the DSH composer draft in Vim, Neovim, Emacs (terminal or GUI), or another configured editor and return it to the input box.",
+  "license": "MIT",
+  "author": "chensy98",
+  "homepage": "https://github.com/chensy98/dsh-external-editor#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chensy98/dsh-external-editor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/chensy98/dsh-external-editor/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "external-editor",
+    "composer",
+    "editor"
+  ],
+  "scripts": {
+    "test": "node --test test/host-pipeline.test.mjs"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.1"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}

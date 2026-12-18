@@ -1,0 +1,9 @@
+# External editor bundle: one dual-face row.
+# The Host half opens the editor and serves an authenticated route; the browser
+# half renders the composer button and settings page and calls that route. The
+# row name must equal the package name so the client module registry resolves
+# ./client.
+- insert:
+    - id: external-editor
+      name: 'dsh-external-editor'
+      config: {}
