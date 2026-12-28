@@ -834,7 +834,7 @@ window.__ModuleLoader__.load({
 
     return {
       name: 'dsh-external-editor',
-      inject: ['slots', 'connection', 'locale', 'timer'],
+      inject: ['slots', 'connection', 'locale', 'std:timer'],
       apply(ctx) {
         live = true
         const locale = ctx.locale
@@ -863,7 +863,7 @@ window.__ModuleLoader__.load({
           status: (payload) => call('status', payload),
           cancel: (payload) => call('cancel', payload),
           saveSettings: (payload) => call('save', payload),
-          sleep: (ms) => ctx.timer.timeout(ms),
+          sleep: (ms) => ctx.std.timer.timeout(ms),
         }
         const resume = (sessionId, inputActions) => resumeJob(sessionId, inputActions, api, t)
 

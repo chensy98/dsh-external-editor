@@ -58,15 +58,17 @@ function makeHarness(config, options = {}) {
         }
       },
     },
-    timer: {
-      timeout(callback, delay) {
-        if (manualTimers) {
-          timeoutCallbacks.push(callback)
-          return () => {}
-        }
-        const handle = setTimeout(callback, delay)
-        timers.add(handle)
-        return () => { clearTimeout(handle); timers.delete(handle) }
+    std: {
+      timer: {
+        timeout(callback, delay) {
+          if (manualTimers) {
+            timeoutCallbacks.push(callback)
+            return () => {}
+          }
+          const handle = setTimeout(callback, delay)
+          timers.add(handle)
+          return () => { clearTimeout(handle); timers.delete(handle) }
+        },
       },
     },
   }

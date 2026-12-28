@@ -21,8 +21,8 @@ import { randomUUID } from 'node:crypto'
 /** Cordis plugin name. */
 export const name = 'external-editor'
 
-/** Required Host services: the Connection RPC carrier that mounts this plugin's channel on the WebServer, process spawning, and timers. */
-export const inject = ['connection', 'subprocess', 'timer', 'webServer']
+/** Required Host services: the Connection RPC carrier that mounts this plugin's channel on the WebServer, process spawning, and timers (`std:timer` since DSH 0.4). */
+export const inject = ['connection', 'subprocess', 'std:timer', 'webServer']
 
 /** Absolute Connection channel; the browser half posts `<channel>/<endpoint>`. */
 const CHANNEL = '/external-editor'
@@ -400,7 +400,7 @@ export function apply(ctx, rawConfig) {
         ? error
         : new EditorError('external-editor/spawn', `The editor or terminal could not be started: ${messageOf(error)}`)
     }
-    job.timer = ctx.timer.timeout(() => { expire(job) }, config.timeoutMs)
+    job.timer = ctx.std.timer.timeout(() => { expire(job) }, config.timeoutMs)
     jobs.set(job.id, job)
     return {
       jobId: job.id,

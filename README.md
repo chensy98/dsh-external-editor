@@ -14,7 +14,7 @@ Published on npm as `dsh-external-editor`. Install it into a DSH profile:
 dsh plugin --profile web add dsh-external-editor
 ```
 
-Or use **Plugins → Add plugin** in the Web UI with `dsh-external-editor`. Requires DSH `0.3.x` (see [Requirements](#requirements)).
+Or use **Plugins → Add plugin** in the Web UI with `dsh-external-editor`. Requires DSH `0.4.x` (see [Requirements](#requirements)).
 
 pnpm skips versions published in the last 24 hours, so to try a fresh release immediately, name the version: `dsh plugin --profile web add dsh-external-editor@1.0.0`.
 
@@ -29,7 +29,7 @@ The browser and Host halves speak DSH's Connection RPC (`@deepseek-ai/dsh-client
 
 ## Requirements
 
-This bundle declares `engines.dsh: "^0.3.0-rc.1"`. DSH checks that range at installation and activation, so the row loads only on the 0.3.x line: a 0.2.x DSH, or a future 0.4.x, is refused with `incompatible-version` instead of failing later at runtime.
+This bundle declares `engines.dsh: "^0.4.0-rc.1"`. DSH checks that range at installation and activation, so the row loads only on the 0.4.x line: an older DSH, or a future 0.5.x, is refused with `incompatible-version` instead of failing later at runtime.
 
 ## Configuration
 
