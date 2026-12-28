@@ -6,6 +6,12 @@ The plugin adds a pencil button to the composer tool row. Clicking it opens the 
 
 Choose the default editor in the **Settings** section of the **External editor** page under **Plugins** — it sits directly below this description, above the component list. Vim, Neovim, Emacs (`emacs -nw`), and Emacs GUI (`emacs`) are configured out of the box; any other terminal or GUI editor can be added through configuration.
 
+## 中文简介
+
+使用外部编辑器打开 DSH 输入框草稿，并将保存后的文本写回输入框。
+
+在输入框工具栏点击铅笔按钮，用配置好的编辑器（Vim、Neovim、Emacs 终端或 GUI 版，或其他编辑器）打开当前草稿，保存退出后文本会写回输入框。默认编辑器与终端命令可在 **Plugins → External editor** 页面设置；需要 Host 能打开终端窗口或 GUI 应用。草稿上限 2 MiB，`@` 引用等标记会以纯文本返回。
+
 ## Install
 
 Published on npm as `dsh-external-editor`. Install it into a DSH profile:
@@ -16,7 +22,7 @@ dsh plugin --profile web add dsh-external-editor
 
 Or use **Plugins → Add plugin** in the Web UI with `dsh-external-editor`. Requires DSH `0.4.x` (see [Requirements](#requirements)).
 
-pnpm skips versions published in the last 24 hours, so to try a fresh release immediately, name the version: `dsh plugin --profile web add dsh-external-editor@1.0.0`.
+pnpm skips versions published in the last 24 hours, so to try a fresh release immediately, name the version: `dsh plugin --profile web add dsh-external-editor@2.0.0`.
 
 ## How it works
 
