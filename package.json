@@ -1,6 +1,6 @@
 {
   "name": "dsh-external-editor",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "type": "module",
   "description": "Compose the DSH composer draft in Vim, Neovim, Emacs (terminal or GUI), or another configured editor and return it to the input box.",
   "license": "MIT",
